@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto Shape em Dia</title>  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #000000, #0f0f0f, #151515);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    .bg-effect {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      background: rgba(255, 255, 255, 0.05);
+      filter: blur(120px);
+      border-radius: 50%;
+      z-index: -1;
+    }
+
+    .bg1 {
+      top: -100px;
+      left: -100px;
+    }
+
+    .bg2 {
+      bottom: -100px;
+      right: -100px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 35px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 40px rgba(255,255,255,0.05);
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(255,255,255,0.08);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 14px;
+      margin-bottom: 25px;
+      color: #ddd;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 65px;
+      line-height: 1.1;
+      margin-bottom: 25px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      max-width: 800px;
+      margin: auto;
+      color: #cfcfcf;
+      font-size: 20px;
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .btn-instagram {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 20px 45px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #ff0066, #ff4d00);
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      transition: 0.3s ease;
+      box-shadow: 0 10px 30px rgba(255,0,102,0.35);
+    }
+
+    .btn-instagram:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 15px 40px rgba(255,0,102,0.45);
+    }
+
+    .stats {
+      margin-top: 70px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 25px;
+      padding: 35px 25px;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: rgba(255,255,255,0.07);
+    }
+
+    .card h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #b5b5b5;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .section {
+      margin-top: 90px;
+      text-align: center;
+    }
+
+    .section h3 {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    .section p {
+      color: #bcbcbc;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    .footer {
+      margin-top: 100px;
+      text-align: center;
+      color: #777;
+      padding-bottom: 30px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 42px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      .btn-instagram {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .section h3 {
+        font-size: 34px;
+      }
+    }
+  </style></head>
+<body>  <div class="bg-effect bg1"></div>
+  <div class="bg-effect bg2"></div>  <div class="container"><section class="hero">
+  <div class="tag">
+    🔥 DISCIPLINA • CONSTÂNCIA • RESULTADO
+  </div>
+
+  <h1>
+    PROJETO SHAPE EM DIA
+  </h1>
+
+  <p>
+    Transforme seu corpo com treinos pesados, alimentação estratégica e disciplina raiz. Entre agora no projeto que está ajudando pessoas comuns a conquistarem um shape de respeito em poucos dias.
+  </p>
+
+  <a
+    class="btn-instagram"
+    href="https://instagram.com/projeto_shapeemdia"
+    target="_blank"
+  >
+    🚀 ACESSAR INSTAGRAM
+  </a>
+
+  <div class="stats">
+
+    <div class="card">
+      <h2>🏋️ Treinos</h2>
+      <p>
+        Protocolos completos para hipertrofia, definição e evolução física real.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🥗 Dieta</h2>
+      <p>
+        Estratégias alimentares simples e eficientes para secar gordura e ganhar massa.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🧠 Mentalidade</h2>
+      <p>
+        Disciplina, foco e constância para desenvolver um estilo de vida diferenciado.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h3>
+    O Shape Não Mente
+  </h3>
+
+  <p>
+    Aqui não existe fórmula mágica. Existe treino, esforço e comprometimento diário. O Projeto Shape em Dia foi criado para quem quer sair da estagnação e construir um físico forte, seco e estético.
+  </p>
+</section>
+
+<section class="section">
+  <h3>
+    Entre Agora
+  </h3>
+
+  <p>
+    Clique no botão acima e tenha acesso aos conteúdos, estratégias e cursos exclusivos do Projeto Shape em Dia.
+  </p>
+</section>
+
+<div class="footer">
+  © 2026 Projeto Shape em Dia • Todos os direitos reservados.
+</div>
+
+  </div></body>
+  </html>
